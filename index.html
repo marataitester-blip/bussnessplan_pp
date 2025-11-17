@@ -1,0 +1,1345 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЖИВОЕ ТАРО - Бизнес-план</title>
+    <style>
+:root {
+  /* Primitive Color Tokens */
+  --color-white: rgba(255, 255, 255, 1);
+  --color-black: rgba(0, 0, 0, 1);
+  --color-cream-50: rgba(252, 252, 249, 1);
+  --color-cream-100: rgba(255, 255, 253, 1);
+  --color-gray-200: rgba(245, 245, 245, 1);
+  --color-gray-300: rgba(167, 169, 169, 1);
+  --color-gray-400: rgba(119, 124, 124, 1);
+  --color-slate-500: rgba(98, 108, 113, 1);
+  --color-brown-600: rgba(94, 82, 64, 1);
+  --color-charcoal-700: rgba(31, 33, 33, 1);
+  --color-charcoal-800: rgba(38, 40, 40, 1);
+  --color-slate-900: rgba(19, 52, 59, 1);
+  --color-teal-300: rgba(50, 184, 198, 1);
+  --color-teal-400: rgba(45, 166, 178, 1);
+  --color-teal-500: rgba(33, 128, 141, 1);
+  --color-teal-600: rgba(29, 116, 128, 1);
+  --color-teal-700: rgba(26, 104, 115, 1);
+  --color-teal-800: rgba(41, 150, 161, 1);
+  --color-red-400: rgba(255, 84, 89, 1);
+  --color-red-500: rgba(192, 21, 47, 1);
+  --color-orange-400: rgba(230, 129, 97, 1);
+  --color-orange-500: rgba(168, 75, 47, 1);
+
+  /* RGB versions for opacity control */
+  --color-brown-600-rgb: 94, 82, 64;
+  --color-teal-500-rgb: 33, 128, 141;
+  --color-slate-900-rgb: 19, 52, 59;
+  --color-slate-500-rgb: 98, 108, 113;
+  --color-red-500-rgb: 192, 21, 47;
+  --color-red-400-rgb: 255, 84, 89;
+  --color-orange-500-rgb: 168, 75, 47;
+  --color-orange-400-rgb: 230, 129, 97;
+
+  /* Background color tokens (Light Mode) */
+  --color-bg-1: rgba(59, 130, 246, 0.08);
+  --color-bg-2: rgba(245, 158, 11, 0.08);
+  --color-bg-3: rgba(34, 197, 94, 0.08);
+  --color-bg-4: rgba(239, 68, 68, 0.08);
+  --color-bg-5: rgba(147, 51, 234, 0.08);
+  --color-bg-6: rgba(249, 115, 22, 0.08);
+  --color-bg-7: rgba(236, 72, 153, 0.08);
+  --color-bg-8: rgba(6, 182, 212, 0.08);
+
+  /* Semantic Color Tokens (Light Mode) */
+  --color-background: var(--color-cream-50);
+  --color-surface: var(--color-cream-100);
+  --color-text: var(--color-slate-900);
+  --color-text-secondary: var(--color-slate-500);
+  --color-primary: var(--color-teal-500);
+  --color-primary-hover: var(--color-teal-600);
+  --color-primary-active: var(--color-teal-700);
+  --color-secondary: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-secondary-hover: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-secondary-active: rgba(var(--color-brown-600-rgb), 0.25);
+  --color-border: rgba(var(--color-brown-600-rgb), 0.2);
+  --color-btn-primary-text: var(--color-cream-50);
+  --color-card-border: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-card-border-inner: rgba(var(--color-brown-600-rgb), 0.12);
+  --color-error: var(--color-red-500);
+  --color-success: var(--color-teal-500);
+  --color-warning: var(--color-orange-500);
+  --color-info: var(--color-slate-500);
+  --color-focus-ring: rgba(var(--color-teal-500-rgb), 0.4);
+  --color-select-caret: rgba(var(--color-slate-900-rgb), 0.8);
+
+  /* Typography */
+  --font-family-base: "FKGroteskNeue", "Geist", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  --font-size-xs: 11px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 14px;
+  --font-size-lg: 16px;
+  --font-size-xl: 18px;
+  --font-size-2xl: 20px;
+  --font-size-3xl: 24px;
+  --font-size-4xl: 30px;
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 550;
+  --font-weight-bold: 600;
+  --line-height-tight: 1.2;
+  --line-height-normal: 1.5;
+
+  /* Spacing */
+  --space-4: 4px;
+  --space-8: 8px;
+  --space-12: 12px;
+  --space-16: 16px;
+  --space-20: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+
+  /* Border Radius */
+  --radius-sm: 6px;
+  --radius-base: 8px;
+  --radius-md: 10px;
+  --radius-lg: 12px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.04), 0 1px 2px rgba(0, 0, 0, 0.02);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.04), 0 2px 4px -1px rgba(0, 0, 0, 0.02);
+
+  /* Custom colors */
+  --accent-purple: #9370DB;
+  --accent-blue: #87CEEB;
+  --accent-green: #90EE90;
+  --accent-yellow: #FFD700;
+  --accent-orange: #FFA500;
+  --accent-red: #FF6B6B;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-gray-400-rgb: 119, 124, 124;
+    --color-teal-300-rgb: 50, 184, 198;
+    --color-gray-300-rgb: 167, 169, 169;
+    --color-gray-200-rgb: 245, 245, 245;
+    --color-background: var(--color-charcoal-700);
+    --color-surface: var(--color-charcoal-800);
+    --color-text: var(--color-gray-200);
+    --color-text-secondary: rgba(var(--color-gray-300-rgb), 0.7);
+    --color-primary: var(--color-teal-300);
+    --color-primary-hover: var(--color-teal-400);
+    --color-primary-active: var(--color-teal-800);
+    --color-secondary: rgba(var(--color-gray-400-rgb), 0.15);
+    --color-secondary-hover: rgba(var(--color-gray-400-rgb), 0.25);
+    --color-border: rgba(var(--color-gray-400-rgb), 0.3);
+    --color-card-border: rgba(var(--color-gray-400-rgb), 0.2);
+    --color-btn-primary-text: var(--color-slate-900);
+  }
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-family-base);
+  background: var(--color-background);
+  color: var(--color-text);
+  line-height: var(--line-height-normal);
+  font-size: var(--font-size-base);
+}
+
+.app-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 260px;
+  background: var(--color-surface);
+  border-right: 1px solid var(--color-card-border);
+  position: fixed;
+  height: 100vh;
+  overflow-y: auto;
+  z-index: 100;
+  transition: transform 0.3s ease;
+}
+
+.sidebar-header {
+  padding: var(--space-24);
+  border-bottom: 1px solid var(--color-card-border);
+}
+
+.logo {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  display: flex;
+  align-items: center;
+  gap: var(--space-8);
+}
+
+.subtitle {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-8);
+}
+
+.nav-menu {
+  padding: var(--space-16) 0;
+}
+
+.nav-item {
+  padding: var(--space-12) var(--space-24);
+  cursor: pointer;
+  transition: all 0.2s;
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  font-size: var(--font-size-base);
+  color: var(--color-text);
+  border-left: 3px solid transparent;
+}
+
+.nav-item:hover {
+  background: var(--color-secondary);
+}
+
+.nav-item.active {
+  background: var(--color-bg-1);
+  border-left-color: var(--color-primary);
+  color: var(--color-primary);
+  font-weight: var(--font-weight-medium);
+}
+
+.nav-icon {
+  font-size: var(--font-size-xl);
+}
+
+/* Mobile Menu Toggle */
+.mobile-toggle {
+  display: none;
+  position: fixed;
+  top: var(--space-16);
+  left: var(--space-16);
+  z-index: 200;
+  background: var(--color-primary);
+  color: var(--color-btn-primary-text);
+  border: none;
+  padding: var(--space-12);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  font-size: var(--font-size-xl);
+}
+
+/* Main Content */
+.main-content {
+  margin-left: 260px;
+  flex: 1;
+  padding: var(--space-32);
+}
+
+.section {
+  display: none;
+}
+
+.section.active {
+  display: block;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(135deg, var(--color-bg-1) 0%, var(--color-bg-5) 100%);
+  padding: var(--space-32);
+  border-radius: var(--radius-lg);
+  margin-bottom: var(--space-32);
+  border: 1px solid var(--color-card-border);
+}
+
+.hero-title {
+  font-size: var(--font-size-4xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-8);
+}
+
+.hero-subtitle {
+  font-size: var(--font-size-lg);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-24);
+}
+
+.metrics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: var(--space-16);
+  margin-top: var(--space-24);
+}
+
+.metric-card {
+  background: var(--color-surface);
+  padding: var(--space-20);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-card-border);
+  box-shadow: var(--shadow-sm);
+}
+
+.metric-icon {
+  font-size: var(--font-size-3xl);
+  margin-bottom: var(--space-8);
+}
+
+.metric-value {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+  margin-bottom: var(--space-4);
+}
+
+.metric-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+}
+
+/* Section Header */
+.section-header {
+  margin-bottom: var(--space-32);
+}
+
+.section-title {
+  font-size: var(--font-size-3xl);
+  font-weight: var(--font-weight-bold);
+  margin-bottom: var(--space-8);
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+}
+
+.section-description {
+  font-size: var(--font-size-base);
+  color: var(--color-text-secondary);
+}
+
+/* Cards */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--space-20);
+  margin-bottom: var(--space-32);
+}
+
+.card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-24);
+  box-shadow: var(--shadow-sm);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--space-12);
+  margin-bottom: var(--space-16);
+}
+
+.card-icon {
+  font-size: var(--font-size-3xl);
+}
+
+.card-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+}
+
+.card-content {
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+}
+
+.card-detail {
+  margin-top: var(--space-12);
+  padding-top: var(--space-12);
+  border-top: 1px solid var(--color-card-border-inner);
+}
+
+.detail-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-bottom: var(--space-4);
+}
+
+.detail-value {
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+}
+
+/* Timeline */
+.timeline {
+  position: relative;
+  padding: var(--space-24) 0;
+}
+
+.timeline-item {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-24);
+  margin-bottom: var(--space-20);
+  position: relative;
+  border-left: 4px solid;
+}
+
+.timeline-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: var(--space-16);
+}
+
+.timeline-month {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-bold);
+}
+
+.timeline-phase {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-4);
+}
+
+.timeline-metrics {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-12);
+  margin-bottom: var(--space-16);
+}
+
+.timeline-metric {
+  font-size: var(--font-size-sm);
+}
+
+.timeline-metric-label {
+  color: var(--color-text-secondary);
+  display: block;
+}
+
+.timeline-metric-value {
+  font-weight: var(--font-weight-bold);
+  font-size: var(--font-size-base);
+  margin-top: var(--space-4);
+}
+
+.timeline-tasks {
+  list-style: none;
+}
+
+.timeline-tasks li {
+  padding: var(--space-8) 0;
+  padding-left: var(--space-20);
+  position: relative;
+}
+
+.timeline-tasks li:before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+  font-weight: bold;
+}
+
+/* Details Toggle */
+.details-toggle {
+  background: var(--color-secondary);
+  border: 1px solid var(--color-border);
+  padding: var(--space-12) var(--space-20);
+  border-radius: var(--radius-base);
+  cursor: pointer;
+  font-size: var(--font-size-base);
+  font-weight: var(--font-weight-medium);
+  color: var(--color-text);
+  margin-top: var(--space-16);
+  transition: all 0.2s;
+}
+
+.details-toggle:hover {
+  background: var(--color-secondary-hover);
+}
+
+.details-content {
+  margin-top: var(--space-16);
+  padding-top: var(--space-16);
+  border-top: 1px solid var(--color-card-border-inner);
+  display: none;
+}
+
+.details-content.show {
+  display: block;
+}
+
+/* Lists */
+.info-list {
+  list-style: none;
+}
+
+.info-list li {
+  padding: var(--space-12);
+  margin-bottom: var(--space-8);
+  background: var(--color-bg-1);
+  border-radius: var(--radius-base);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.list-label {
+  font-weight: var(--font-weight-medium);
+}
+
+.list-value {
+  color: var(--color-primary);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Chart Container */
+.chart-container {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-24);
+  margin-bottom: var(--space-24);
+  height: 400px;
+}
+
+.chart-title {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-20);
+}
+
+/* Risk Badge */
+.risk-badge {
+  display: inline-block;
+  padding: var(--space-4) var(--space-12);
+  border-radius: var(--radius-full);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-medium);
+}
+
+.risk-badge.high {
+  background: rgba(var(--color-red-500-rgb), 0.15);
+  color: var(--color-error);
+}
+
+.risk-badge.medium {
+  background: rgba(var(--color-orange-500-rgb), 0.15);
+  color: var(--color-warning);
+}
+
+.risk-badge.low {
+  background: rgba(var(--color-teal-500-rgb), 0.15);
+  color: var(--color-success);
+}
+
+/* Week Cards */
+.week-card {
+  background: var(--color-surface);
+  border: 1px solid var(--color-card-border);
+  border-radius: var(--radius-lg);
+  padding: var(--space-20);
+  margin-bottom: var(--space-16);
+}
+
+.week-header {
+  font-size: var(--font-size-lg);
+  font-weight: var(--font-weight-semibold);
+  margin-bottom: var(--space-12);
+  color: var(--color-primary);
+}
+
+.week-tasks {
+  list-style: none;
+}
+
+.week-tasks li {
+  padding: var(--space-8) 0;
+  padding-left: var(--space-20);
+  position: relative;
+}
+
+.week-tasks li:before {
+  content: "→";
+  position: absolute;
+  left: 0;
+  color: var(--color-primary);
+}
+
+/* Progress Bar */
+.progress-bar {
+  width: 100%;
+  height: 24px;
+  background: var(--color-secondary);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin: var(--space-12) 0;
+}
+
+.progress-fill {
+  height: 100%;
+  background: var(--color-primary);
+  transition: width 0.5s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-btn-primary-text);
+  font-size: var(--font-size-sm);
+  font-weight: var(--font-weight-bold);
+}
+
+/* Stats Row */
+.stats-row {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: var(--space-16);
+  margin: var(--space-24) 0;
+}
+
+.stat-box {
+  text-align: center;
+  padding: var(--space-16);
+  background: var(--color-bg-2);
+  border-radius: var(--radius-base);
+}
+
+.stat-value {
+  font-size: var(--font-size-2xl);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-primary);
+}
+
+.stat-label {
+  font-size: var(--font-size-sm);
+  color: var(--color-text-secondary);
+  margin-top: var(--space-4);
+}
+
+/* Mobile Responsive */
+@media (max-width: 768px) {
+  .sidebar {
+    transform: translateX(-100%);
+  }
+
+  .sidebar.open {
+    transform: translateX(0);
+  }
+
+  .mobile-toggle {
+    display: block;
+  }
+
+  .main-content {
+    margin-left: 0;
+    padding: var(--space-16);
+    padding-top: 64px;
+  }
+
+  .hero {
+    padding: var(--space-20);
+  }
+
+  .hero-title {
+    font-size: var(--font-size-2xl);
+  }
+
+  .metrics-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cards-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .timeline-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .chart-container {
+    height: 300px;
+  }
+}
+
+@font-face {
+  font-family: 'FKGroteskNeue';
+  src: url('https://r2cdn.perplexity.ai/fonts/FKGroteskNeue.woff2') format('woff2');
+}
+    </style>
+</head>
+<body>
+    <div class="app-container">
+        <button class="mobile-toggle" onclick="toggleSidebar()">☰</button>
+        
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <div class="logo">🃏 ЖИВОЕ ТАРО</div>
+                <div class="subtitle">Бизнес-план на 6 месяцев</div>
+            </div>
+            <nav class="nav-menu">
+                <div class="nav-item active" onclick="showSection('overview')">
+                    <span class="nav-icon">🏠</span>
+                    <span>Обзор</span>
+                </div>
+                <div class="nav-item" onclick="showSection('goals')">
+                    <span class="nav-icon">🎯</span>
+                    <span>Цели и итоги</span>
+                </div>
+                <div class="nav-item" onclick="showSection('products')">
+                    <span class="nav-icon">🛍️</span>
+                    <span>Продукты</span>
+                </div>
+                <div class="nav-item" onclick="showSection('timeline')">
+                    <span class="nav-icon">📅</span>
+                    <span>Дорожная карта</span>
+                </div>
+                <div class="nav-item" onclick="showSection('revenue')">
+                    <span class="nav-icon">💰</span>
+                    <span>Выручка/Расходы</span>
+                </div>
+                <div class="nav-item" onclick="showSection('funnel')">
+                    <span class="nav-icon">🔥</span>
+                    <span>Воронка</span>
+                </div>
+                <div class="nav-item" onclick="showSection('kpi')">
+                    <span class="nav-icon">📊</span>
+                    <span>KPI/Метрики</span>
+                </div>
+                <div class="nav-item" onclick="showSection('risks')">
+                    <span class="nav-icon">⚠️</span>
+                    <span>Риски</span>
+                </div>
+                <div class="nav-item" onclick="showSection('first30')">
+                    <span class="nav-icon">🚀</span>
+                    <span>Стартовые задачи</span>
+                </div>
+            </nav>
+        </aside>
+
+        <main class="main-content">
+            <!-- Overview Section -->
+            <section id="overview" class="section active">
+                <div class="hero">
+                    <h1 class="hero-title">🃏 ЖИВОЕ ТАРО</h1>
+                    <p class="hero-subtitle">Экосистема Telegram-приложений для монетизации таро-колод</p>
+                    <div class="metrics-grid">
+                        <div class="metric-card">
+                            <div class="metric-icon">💰</div>
+                            <div class="metric-value">553 000 ₽</div>
+                            <div class="metric-label">Общая выручка</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">📈</div>
+                            <div class="metric-value">207 000 ₽</div>
+                            <div class="metric-label">Чистая прибыль</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">👥</div>
+                            <div class="metric-value">27 500</div>
+                            <div class="metric-label">Всего пользователей</div>
+                        </div>
+                        <div class="metric-card">
+                            <div class="metric-icon">🎯</div>
+                            <div class="metric-value">59.8%</div>
+                            <div class="metric-label">ROI</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="section-header">
+                    <h2 class="section-title">📋 Краткая информация</h2>
+                    <p class="section-description">Период: Ноябрь 2025 - Апрель 2026</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🎯</span>
+                            <h3 class="card-title">Миссия</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Создание экосистемы Telegram-приложений для монетизации таро-колод с множественными точками входа и конверсии</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">⏱️</span>
+                            <h3 class="card-title">Окупаемость</h3>
+                        </div>
+                        <div class="card-content">
+                            <p style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">3 месяца</p>
+                            <p style="margin-top: var(--space-8);">Полная окупаемость инвестиций к концу января 2026</p>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🤖</span>
+                            <h3 class="card-title">Запланировано</h3>
+                        </div>
+                        <div class="card-content">
+                            <p style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">5-7 ботов</p>
+                            <p style="margin-top: var(--space-8);">Различные продукты для максимального охвата аудитории</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Goals Section -->
+            <section id="goals" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">🎯 Цели и итоги</h2>
+                    <p class="section-description">Ключевые показатели на период ноябрь 2025 - апрель 2026</p>
+                </div>
+
+                <h3 style="font-size: var(--font-size-xl); font-weight: var(--font-weight-semibold); margin-bottom: var(--space-20);">💰 Финансовые цели</h3>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">💰</span>
+                            <h3 class="card-title">Общая выручка</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">553 000 ₽</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h3 class="card-title">Чистая прибыль</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">207 000 ₽</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🎯</span>
+                            <h3 class="card-title">Средний ROI</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">59.8%</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">⏱️</span>
+                            <h3 class="card-title">Окупаемость</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">3 месяца</div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="font-size: var(--font-size-xl); font-weight: var(--font-weight-semibold); margin: var(--space-32) 0 var(--space-20);">📱 Продуктовые цели</h3>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">👥</span>
+                            <h3 class="card-title">Всего пользователей</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">27 500</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">💳</span>
+                            <h3 class="card-title">Платящие клиенты</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">1 455</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🔄</span>
+                            <h3 class="card-title">Конверсия</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">2%</div>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🤖</span>
+                            <h3 class="card-title">Ботов запущено</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="font-size: var(--font-size-3xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">5-7 шт</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: var(--space-32);">
+                    <div class="chart-container">
+                        <div class="chart-title">Динамика роста выручки по месяцам</div>
+                        <canvas id="revenueChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Products Section -->
+            <section id="products" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">🛍️ Продуктовая линейка</h2>
+                    <p class="section-description">Комплексная экосистема приложений и сервисов</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🃏</span>
+                            <h3 class="card-title">Флагманское приложение</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Полная колода 80 карт с анимацией</p>
+                            <div class="card-detail">
+                                <div class="detail-label">Монетизация:</div>
+                                <div class="detail-value">Freemium: 5 раскладов/день бесплатно</div>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">Ценообразование:</div>
+                                <div class="detail-value">10 Stars (сутки), 50 Stars (неделя)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🤖</span>
+                            <h3 class="card-title">Боты-сателлиты</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Таро Любви, Денег, Да/Нет, Кибер-Таро</p>
+                            <div class="card-detail">
+                                <div class="detail-label">Монетизация:</div>
+                                <div class="detail-value">Вирусные точки входа</div>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">Ценообразование:</div>
+                                <div class="detail-value">1 карта бесплатно/день</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">📢</span>
+                            <h3 class="card-title">Telegram-канал</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Образовательный контент + реклама</p>
+                            <div class="card-detail">
+                                <div class="detail-label">Монетизация:</div>
+                                <div class="detail-value">Органическое продвижение</div>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">Ценообразование:</div>
+                                <div class="detail-value">Бесплатно</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">✨</span>
+                            <h3 class="card-title">Консультации МирМаг</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Персональные расклады от автора</p>
+                            <div class="card-detail">
+                                <div class="detail-label">Монетизация:</div>
+                                <div class="detail-value">Премиум-сегмент</div>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">Ценообразование:</div>
+                                <div class="detail-value">1500-3000 руб.</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Timeline Section -->
+            <section id="timeline" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">📅 Дорожная карта</h2>
+                    <p class="section-description">План развития на 6 месяцев: ноябрь 2025 - апрель 2026</p>
+                </div>
+
+                <div class="timeline" id="timelineContainer"></div>
+            </section>
+
+            <!-- Revenue Section -->
+            <section id="revenue" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">💰 Выручка и расходы</h2>
+                    <p class="section-description">Структура доходов и финансовая модель</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">⭐</span>
+                            <h3 class="card-title">Telegram Stars</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 70%;">70%</div>
+                            </div>
+                            <ul class="info-list">
+                                <li>Разовые расклады: 10-30 Stars</li>
+                                <li>Подписка сутки: 10 Stars</li>
+                                <li>Подписка неделя: 50 Stars</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">💎</span>
+                            <h3 class="card-title">Дополнительные</h3>
+                        </div>
+                        <div class="card-content">
+                            <div class="progress-bar">
+                                <div class="progress-fill" style="width: 30%;">30%</div>
+                            </div>
+                            <ul class="info-list">
+                                <li>Реклама в канале</li>
+                                <li>Консультации</li>
+                                <li>Партнерские программы</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="margin-top: var(--space-32);">
+                    <div class="chart-container">
+                        <div class="chart-title">Структура источников выручки</div>
+                        <canvas id="revenueSourcesChart"></canvas>
+                    </div>
+                </div>
+
+                <div style="margin-top: var(--space-32);">
+                    <div class="chart-container">
+                        <div class="chart-title">Динамика прибыли и ROI</div>
+                        <canvas id="profitChart"></canvas>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Funnel Section -->
+            <section id="funnel" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">🔥 Маркетинговая воронка</h2>
+                    <p class="section-description">Путь пользователя от первого касания до платежа</p>
+                </div>
+
+                <div class="timeline">
+                    <div class="timeline-item" style="border-left-color: #FF6B6B;">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-month">🎯 Привлечение</div>
+                                <div class="timeline-phase">Первое касание</div>
+                            </div>
+                        </div>
+                        <ul class="timeline-tasks">
+                            <li>Реклама в Telegram-каналах</li>
+                            <li>TikTok/Reels/Shorts</li>
+                            <li>Партизанский маркетинг</li>
+                            <li>Telegram Ads</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item" style="border-left-color: #FFA500;">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-month">🔥 Вовлечение</div>
+                                <div class="timeline-phase">Первый опыт</div>
+                            </div>
+                        </div>
+                        <ul class="timeline-tasks">
+                            <li>Бесплатные боты-сателлиты</li>
+                            <li>5 бесплатных попыток</li>
+                            <li>Push-уведомления</li>
+                            <li>Вирусный контент</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item" style="border-left-color: #90EE90;">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-month">💳 Конверсия</div>
+                                <div class="timeline-phase">Первая покупка</div>
+                            </div>
+                        </div>
+                        <ul class="timeline-tasks">
+                            <li>Ограничение попыток</li>
+                            <li>Спецпредложения</li>
+                            <li>VIP-режим с анимациями</li>
+                            <li>Эксклюзивный контент</li>
+                        </ul>
+                    </div>
+
+                    <div class="timeline-item" style="border-left-color: #87CEEB;">
+                        <div class="timeline-header">
+                            <div>
+                                <div class="timeline-month">🔄 Удержание</div>
+                                <div class="timeline-phase">Лояльность</div>
+                            </div>
+                        </div>
+                        <ul class="timeline-tasks">
+                            <li>Карта Дня (ритуал)</li>
+                            <li>Система достижений</li>
+                            <li>Комьюнити</li>
+                            <li>Персонализация</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- KPI Section -->
+            <section id="kpi" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">📊 KPI и метрики</h2>
+                    <p class="section-description">Ключевые показатели эффективности</p>
+                </div>
+
+                <h3 style="font-size: var(--font-size-xl); font-weight: var(--font-weight-semibold); margin-bottom: var(--space-20);">👥 Пользовательские метрики</h3>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">📱</span>
+                            <h3 class="card-title">DAU</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Ежедневная аудитория</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Отслеживание активности пользователей каждый день</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">📅</span>
+                            <h3 class="card-title">MAU</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Месячная аудитория</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Уникальные пользователи за месяц</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🔄</span>
+                            <h3 class="card-title">Retention</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Возврат пользователей</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Процент пользователей, возвращающихся к приложению</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">💳</span>
+                            <h3 class="card-title">Free→Paid</h3>
+                        </div>
+                        <div class="card-content">
+                            <p>Конверсия 2-3%</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Переход из бесплатного в платное использование</div>
+                        </div>
+                    </div>
+                </div>
+
+                <h3 style="font-size: var(--font-size-xl); font-weight: var(--font-weight-semibold); margin: var(--space-32) 0 var(--space-20);">💰 Финансовые метрики</h3>
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">💵</span>
+                            <h3 class="card-title">ARPU</h3>
+                        </div>
+                        <div class="card-content">
+                            <p style="font-size: var(--font-size-2xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">150 ₽/месяц</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Average Revenue Per User - средняя выручка на пользователя</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">💎</span>
+                            <h3 class="card-title">LTV</h3>
+                        </div>
+                        <div class="card-content">
+                            <p style="font-size: var(--font-size-2xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">450 ₽</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Lifetime Value - общая ценность клиента за все время</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">📉</span>
+                            <h3 class="card-title">CAC</h3>
+                        </div>
+                        <div class="card-content">
+                            <p style="font-size: var(--font-size-2xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">300 ₽</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Customer Acquisition Cost - стоимость привлечения клиента</div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">📈</span>
+                            <h3 class="card-title">ROI</h3>
+                        </div>
+                        <div class="card-content">
+                            <p style="font-size: var(--font-size-2xl); font-weight: var(--font-weight-bold); color: var(--color-primary);">&gt;50%</p>
+                            <div style="margin-top: var(--space-12); font-size: var(--font-size-sm); color: var(--color-text-secondary);">Return on Investment - возврат инвестиций</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Risks Section -->
+            <section id="risks" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">⚠️ Риски и митигация</h2>
+                    <p class="section-description">Потенциальные угрозы и стратегии снижения рисков</p>
+                </div>
+
+                <div class="cards-grid">
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">📉</span>
+                            <h3 class="card-title">Низкая конверсия</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="margin-bottom: var(--space-12);">
+                                <span class="risk-badge medium">Средняя</span>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">Митигация:</div>
+                                <div class="detail-value">A/B тесты, улучшение UX</div>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">План B:</div>
+                                <div class="detail-value">Снижение цен</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">💸</span>
+                            <h3 class="card-title">Высокая стоимость рекламы</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="margin-bottom: var(--space-12);">
+                                <span class="risk-badge high">Высокая</span>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">Митигация:</div>
+                                <div class="detail-value">Органика, малые каналы</div>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">План B:</div>
+                                <div class="detail-value">Контент-маркетинг</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <span class="card-icon">🚫</span>
+                            <h3 class="card-title">Блокировка рекламы эзотерики</h3>
+                        </div>
+                        <div class="card-content">
+                            <div style="margin-bottom: var(--space-12);">
+                                <span class="risk-badge medium">Средняя</span>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">Митигация:</div>
+                                <div class="detail-value">Позиционирование как психология</div>
+                            </div>
+                            <div class="card-detail">
+                                <div class="detail-label">План B:</div>
+                                <div class="detail-value">Органический рост</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- First 30 Days Section -->
+            <section id="first30" class="section">
+                <div class="section-header">
+                    <h2 class="section-title">🚀 Стартовые задачи</h2>
+                    <p class="section-description">Первые 30 дней проекта: 18 ноября - 15 декабря 2025</p>
+                </div>
+
+                <div class="week-card">
+                    <div class="week-header">📅 Неделя 1 (18-24 ноября)</div>
+                    <ul class="week-tasks">
+                        <li>Финализация приложения с Stars</li>
+                        <li>Запуск 2 ботов-сателлитов</li>
+                        <li>Создание Telegram-канала</li>
+                        <li>Подготовка 10 постов</li>
+                    </ul>
+                </div>
+
+                <div class="week-card">
+                    <div class="week-header">📅 Неделя 2 (25 ноября - 1 декабря)</div>
+                    <ul class="week-tasks">
+                        <li>Поиск 20 каналов для рекламы</li>
+                        <li>Подготовка креативов</li>
+                        <li>Запуск аналитики</li>
+                        <li>Первые публикации</li>
+                    </ul>
+                </div>
+
+                <div class="week-card">
+                    <div class="week-header">📅 Неделя 3 (2-8 декабря)</div>
+                    <ul class="week-tasks">
+                        <li>Первые рекламные закупки</li>
+                        <li>Запуск 3-го бота</li>
+                        <li>Активность в чатах</li>
+                        <li>Анализ данных</li>
+                    </ul>
+                </div>
+
+                <div class="week-card">
+                    <div class="week-header">📅 Неделя 4 (9-15 декабря)</div>
+                    <ul class="week-tasks">
+                        <li>Масштабирование каналов</li>
+                        <li>Оптимизация воронки</li>
+                        <li>Подготовка видео</li>
+                        <li>Планирование месяца</li>
+                    </ul>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
